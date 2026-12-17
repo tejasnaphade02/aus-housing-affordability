@@ -18,3 +18,6 @@ wpi <- wpi_raw |>
 glimpse(wpi)
 wpi |> distinct(series)
 range(wpi$date)
+
+# Save Table 2b for the cleaning script
+write_rds(wpi, "data/raw/wpi_2b.rds")
